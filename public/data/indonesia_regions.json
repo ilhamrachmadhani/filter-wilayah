@@ -1,0 +1,130 @@
+{
+    "provinces": [
+        {
+            "id": "1",
+            "name": "Kepulauan Riau",
+            "regencies": [
+                {
+                    "id": "1",
+                    "name": "Kota Batam",
+                    "districts": [
+                        {
+                            "id": "1",
+                            "name": "Batam Kota"
+                        },
+                        {
+                            "id": "2",
+                            "name": "Batu Ampar"
+                        },
+                        {
+                            "id": "3",
+                            "name": "Belakang Padang"
+                        }
+                    ]
+                },
+                {
+                    "id": "2",
+                    "name": "Kota Tanjung Pinang",
+                    "districts": [
+                        {
+                            "id": "4",
+                            "name": "Bukit Bestari"
+                        },
+                        {
+                            "id": "5",
+                            "name": "Tanjung Pinang Barat"
+                        },
+                        {
+                            "id": "6",
+                            "name": "Tanjung Pinang Kota"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "2",
+            "name": "DKI Jakarta",
+            "regencies": [
+                {
+                    "id": "3",
+                    "name": "Jakarta Selatan",
+                    "districts": [
+                        {
+                            "id": "7",
+                            "name": "Kebayoran Baru"
+                        },
+                        {
+                            "id": "8",
+                            "name": "Kebayoran Lama"
+                        },
+                        {
+                            "id": "9",
+                            "name": "Cilandak"
+                        }
+                    ]
+                },
+                {
+                    "id": "4",
+                    "name": "Jakarta Barat",
+                    "districts": [
+                        {
+                            "id": "10",
+                            "name": "Kebon Jeruk"
+                        },
+                        {
+                            "id": "11",
+                            "name": "Tamansari"
+                        },
+                        {
+                            "id": "12",
+                            "name": "Grogol Petamburan"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "name": "Bali",
+            "regencies": [
+                {
+                    "id": "5",
+                    "name": "Kota Denpasar",
+                    "districts": [
+                        {
+                            "id": "13",
+                            "name": "Denpasar Selatan"
+                        },
+                        {
+                            "id": "14",
+                            "name": "Denpasar Barat"
+                        },
+                        {
+                            "id": "15",
+                            "name": "Denpasar Utara"
+                        }
+                    ]
+                },
+                {
+                    "id": "6",
+                    "name": "Badung",
+                    "districts": [
+                        {
+                            "id": "16",
+                            "name": "Kuta"
+                        },
+                        {
+                            "id": "17",
+                            "name": "Kuta Selatan"
+                        },
+                        {
+                            "id": "18",
+                            "name": "Kuta Utara"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
